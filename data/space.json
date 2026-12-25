@@ -1,0 +1,9 @@
+{
+  "schema": "hyper-dimension.geo-campus/v1",
+  "spaceId": "haidian-beijing",
+  "name": "海淀外国语 · 海淀校区",
+  "geometry": "campus.json",
+  "reception": "reception.json",
+  "geometryHash": "07b40de81bc17fecac9fd3c326df0bffff7942d7e604e4e74a0c39f1f47b87ed",
+  "host": "Haidian school copy of UW outdoor adapter"
+}

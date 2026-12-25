@@ -1,0 +1,5144 @@
+{
+  "format": "uw.metric-depth-scene/v1",
+  "version": "haidian-1.1.0",
+  "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+  "geometryHash": "07b40de81bc17fecac9fd3c326df0bffff7942d7e604e4e74a0c39f1f47b87ed",
+  "pixelsPerMetre": 4,
+  "tileSize": 512,
+  "left": -454,
+  "top": -269,
+  "width": 3626,
+  "height": 2034,
+  "depthCodec": {
+    "range": [
+      -512,
+      511.984375
+    ],
+    "stepsPerMetre": 64,
+    "channels": "UW depth/owner codec retained"
+  },
+  "projection": {
+    "ground": [
+      0.78,
+      0.39
+    ],
+    "height": 0.9553009996854394,
+    "sourceScale": 1,
+    "groundMapScale": 1
+  },
+  "lighting": "shared warm daylight",
+  "tiles": [
+    {
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-1024-0-v1.png",
+      "depth": "haidian-depth-1024-0-v1.png",
+      "owners": [
+        0,
+        1,
+        2,
+        84,
+        88
+      ],
+      "colorSha256": "e12c294ebc64e47c0884fbe28391f436ca1d2d3ed52065b52d2844ce2ebff902",
+      "depthSha256": "72a892d4d1d3ee8f06c5c3eecb808a097a9fa9aff2bcc05289cf2b6c35ea7f05",
+      "bytes": 18298
+    },
+    {
+      "x": 1536,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-1536-0-v1.png",
+      "depth": "haidian-depth-1536-0-v1.png",
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        38,
+        40,
+        42
+      ],
+      "colorSha256": "c05b72b949b626ccaace0641af8d5bbecc5491c0232e76828a30dec9086d9d00",
+      "depthSha256": "ec3cc931c2120f968208056d96f4e845497c8fd2799a145210319501134df1cc",
+      "bytes": 12341
+    },
+    {
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-512-512-v1.png",
+      "depth": "haidian-depth-512-512-v1.png",
+      "owners": [
+        0,
+        27,
+        29,
+        79
+      ],
+      "colorSha256": "dc47f106cbcbf752648390814dc26cdb01eb5a138bcd2f30c68eaed0acb705c9",
+      "depthSha256": "ce6713c4cf6077a0121d162daaeda815b06d0487a82e6793e885c4078aa89022",
+      "bytes": 3239
+    },
+    {
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-1024-512-v1.png",
+      "depth": "haidian-depth-1024-512-v1.png",
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        79,
+        81
+      ],
+      "colorSha256": "961c273f8a5ffc03363a123524f7042b0f513488609c884567134c2fb552228d",
+      "depthSha256": "5658ac441f93659b4e87d0a99de5cbd3091e3b176dbb978b2d3badda6251ea3c",
+      "bytes": 80661
+    },
+    {
+      "x": 1536,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-1536-512-v1.png",
+      "depth": "haidian-depth-1536-512-v1.png",
+      "owners": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        46,
+        48,
+        50,
+        54,
+        56,
+        58,
+        59,
+        60,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73,
+        127,
+        128,
+        129,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "colorSha256": "0c54d137b531288554c9983bfa37140b79626ab67b9a8548e6f4fa3a30e9f107",
+      "depthSha256": "f51296c8a29e07b85b4e636c0ee897bed8350c6eb99f32d6ed74cecd363d0b80",
+      "bytes": 132187
+    },
+    {
+      "x": 2048,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-2048-512-v1.png",
+      "depth": "haidian-depth-2048-512-v1.png",
+      "owners": [
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78
+      ],
+      "colorSha256": "e5fe8be106dfbc8229133d63e9e2250a914d694573a93db851416e21754e556c",
+      "depthSha256": "9a49fef608a2985fe7de1af1e644436eded81faeee1d4191b742c20a394b5a77",
+      "bytes": 121277
+    },
+    {
+      "x": 2560,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-2560-512-v1.png",
+      "depth": "haidian-depth-2560-512-v1.png",
+      "owners": [
+        0,
+        13,
+        14,
+        15
+      ],
+      "colorSha256": "5e6d49cab69219661a0398f36a6aa86aba98f07b1870c22ef7c65f16f8451b9e",
+      "depthSha256": "4bd6f1feb601ee3244b96c0dbaab930f52a71e4a811f92dd18dfb3d2e170c3f7",
+      "bytes": 58068
+    },
+    {
+      "x": 1024,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-1024-1024-v1.png",
+      "depth": "haidian-depth-1024-1024-v1.png",
+      "owners": [
+        0,
+        20,
+        107,
+        108
+      ],
+      "colorSha256": "d55ef28b4bc19617861b06e284e59ea0da4dfc18b22d645f6ddd8e8174408e6e",
+      "depthSha256": "54bfdd680aacf8d36ade9d2d2627a875e5dfdaa03d5c89ec6ae7c4e089807d12",
+      "bytes": 9930
+    },
+    {
+      "x": 1536,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-1536-1024-v1.png",
+      "depth": "haidian-depth-1536-1024-v1.png",
+      "owners": [
+        0,
+        20,
+        21,
+        22,
+        71,
+        73,
+        75,
+        77,
+        129,
+        130,
+        131,
+        143
+      ],
+      "colorSha256": "08642271012f16baf0c498ba3ac1ba2608160bb46b9503fd6f56c461328f0fca",
+      "depthSha256": "f01d9ab5a4991a121407b21514aed45df980847f02f2a6da1b4595c6f0b9c426",
+      "bytes": 82573
+    },
+    {
+      "x": 2048,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-2048-1024-v1.png",
+      "depth": "haidian-depth-2048-1024-v1.png",
+      "owners": [
+        0,
+        12,
+        13,
+        16,
+        22,
+        23,
+        24,
+        26,
+        105,
+        106,
+        137,
+        141,
+        142,
+        147,
+        148
+      ],
+      "colorSha256": "e96a03722d436f7b16e2369ec37334b9ad6f1bece5ff30ace43f5d91109d25f5",
+      "depthSha256": "2a40e68a7de008b63cd9d9b93a10d4649bcac01f46ebb2ee134cd35fadb48349",
+      "bytes": 75468
+    },
+    {
+      "x": 2560,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "color": "haidian-color-2560-1024-v1.png",
+      "depth": "haidian-depth-2560-1024-v1.png",
+      "owners": [
+        0,
+        13,
+        16,
+        17,
+        23,
+        106,
+        138,
+        139,
+        140
+      ],
+      "colorSha256": "f95a3f687fe53297de61d3b8f9c656dd554ddd1e96487b8cc9d2ad0f9a8af3d8",
+      "depthSha256": "cf41448522418da5cb871bdbc6aa00e0a898eca342b363e510bb88780fc2b58e",
+      "bytes": 30352
+    },
+    {
+      "x": 1024,
+      "y": 1536,
+      "width": 512,
+      "height": 498,
+      "color": "haidian-color-1024-1536-v1.png",
+      "depth": "haidian-depth-1024-1536-v1.png",
+      "owners": [
+        0,
+        19,
+        20,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        146
+      ],
+      "colorSha256": "7b4c369b66e058a4011a84aca586e27105944e2be75c0009dca99489a3e9eb53",
+      "depthSha256": "1b76ff80f39785247d1bcfe45638c5951ace68d4a651ab5d7de29e80304b819e",
+      "bytes": 22912
+    },
+    {
+      "x": 1536,
+      "y": 1536,
+      "width": 512,
+      "height": 498,
+      "color": "haidian-color-1536-1536-v1.png",
+      "depth": "haidian-depth-1536-1536-v1.png",
+      "owners": [
+        0,
+        18,
+        19,
+        20,
+        91,
+        92,
+        93,
+        94,
+        95,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        143,
+        144,
+        145
+      ],
+      "colorSha256": "db7065b4fc3d4455a4f25a17bcf5060fe9d2cba1d4b6165e76816d2280d664fd",
+      "depthSha256": "9ccf3f885f8a6ad2cae66529ea357e89540559e01ebe41cca4a2838f60460b08",
+      "bytes": 82585
+    },
+    {
+      "x": 2048,
+      "y": 1536,
+      "width": 512,
+      "height": 498,
+      "color": "haidian-color-2048-1536-v1.png",
+      "depth": "haidian-depth-2048-1536-v1.png",
+      "owners": [
+        0,
+        18,
+        23,
+        24,
+        25,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "colorSha256": "ee10a167fbcaf71996b4f12419bfc23d277b2455f58eebc9e4a09f5224f4034a",
+      "depthSha256": "5347440c85567b7c23ba09eef2591f3f9b6db828bd256ca35a626dcfe06a6dbf",
+      "bytes": 48938
+    }
+  ],
+  "portraits": [
+    {
+      "placeId": "primary-dormitory",
+      "path": "portrait-primary-dormitory-v1.png",
+      "width": 563,
+      "height": 354,
+      "bytes": 52363,
+      "sha256": "d1d892cecf6ee3e8b02555da1d552844a2ee736d3ef9d9baf25de8cac6a5f33e"
+    },
+    {
+      "placeId": "boys-dormitory",
+      "path": "portrait-boys-dormitory-v1.png",
+      "width": 376,
+      "height": 261,
+      "bytes": 29760,
+      "sha256": "2f24b09c7cfa87c571a0b02e3284b9fc8131ca29d22183e7edfa04a058871ea8"
+    },
+    {
+      "placeId": "girls-dormitory",
+      "path": "portrait-girls-dormitory-v1.png",
+      "width": 373,
+      "height": 260,
+      "bytes": 28239,
+      "sha256": "cfddb2104b105a2d18c0cfb05d55f3d781821809e5b61f9723d2c4fb3f1ca82f"
+    },
+    {
+      "placeId": "dining-hall",
+      "path": "portrait-dining-hall-v1.png",
+      "width": 228,
+      "height": 166,
+      "bytes": 12648,
+      "sha256": "4df2e1319fad9b96446096864cb560d11fdf6f894305ff627147b73af0d52ef7"
+    },
+    {
+      "placeId": "primary-teaching",
+      "path": "portrait-primary-teaching-v1.png",
+      "width": 418,
+      "height": 245,
+      "bytes": 28514,
+      "sha256": "c8d8f73f0a6f541c144872020ab9fd9689f61997956dfef3280c4a706b5b04e6"
+    },
+    {
+      "placeId": "library",
+      "path": "portrait-library-v1.png",
+      "width": 153,
+      "height": 126,
+      "bytes": 8794,
+      "sha256": "7a54690d7e4fffc956f858be3cc92564d1ee8384c542b19e80a05442f0c8dfb9"
+    },
+    {
+      "placeId": "primary-complex",
+      "path": "portrait-primary-complex-v1.png",
+      "width": 269,
+      "height": 198,
+      "bytes": 18620,
+      "sha256": "597db059d053bd4d352ca4d89d681b07be240188eca6c48ec67a746c92724a5f"
+    },
+    {
+      "placeId": "laboratory",
+      "path": "portrait-laboratory-v1.png",
+      "width": 274,
+      "height": 201,
+      "bytes": 18538,
+      "sha256": "b751cab2af3af9612704dc3aafce1f56cbe488443517e2b6a9d5b55c7f1c1c30"
+    },
+    {
+      "placeId": "art-building",
+      "path": "portrait-art-building-v1.png",
+      "width": 259,
+      "height": 180,
+      "bytes": 14741,
+      "sha256": "2b7597259c45d3476dd93b08a8958d163813b5bf13a29481b1bf43fbd5cad645"
+    },
+    {
+      "placeId": "middle-complex",
+      "path": "portrait-middle-complex-v1.png",
+      "width": 224,
+      "height": 174,
+      "bytes": 13947,
+      "sha256": "1160c6b3b2b1342613561b168d517d87b736216ec4c65a9c7d16b065c47c2953"
+    },
+    {
+      "placeId": "senior-teaching",
+      "path": "portrait-senior-teaching-v1.png",
+      "width": 286,
+      "height": 207,
+      "bytes": 19051,
+      "sha256": "7b7236092c4f60b71ad00f00b574252ebe60cfbdd087d0a0fb78d9fbf11e7a47"
+    },
+    {
+      "placeId": "gymnasium",
+      "path": "portrait-gymnasium-v1.png",
+      "width": 329,
+      "height": 210,
+      "bytes": 23585,
+      "sha256": "ce87d7d19a389905844418f7b0ded42ad0fe4a680ad7fa1c6b41b9a547f19aea"
+    },
+    {
+      "placeId": "swimming-hall",
+      "path": "portrait-swimming-hall-v1.png",
+      "width": 333,
+      "height": 206,
+      "bytes": 22966,
+      "sha256": "ab74a74328062929f1819433b66017371ee5b71de7052ed03432db51438e162e"
+    },
+    {
+      "placeId": "table-tennis-dome",
+      "path": "portrait-table-tennis-dome-v1.png",
+      "width": 207,
+      "height": 142,
+      "bytes": 13244,
+      "sha256": "0ed069d535e046991779506c577c7f87aa4bc2866ffd03ed77b0bae626cb55b1"
+    },
+    {
+      "placeId": "fencing-center",
+      "path": "portrait-fencing-center-v1.png",
+      "width": 150,
+      "height": 109,
+      "bytes": 8126,
+      "sha256": "e469a7ae7be413b986fe58e2f458ce479d90dd99da7a54854d0cbb6c6bc4552a"
+    },
+    {
+      "placeId": "sports-service",
+      "path": "portrait-sports-service-v1.png",
+      "width": 266,
+      "height": 157,
+      "bytes": 7783,
+      "sha256": "20cf156891ee0a5fa2e3e4e14a4c03872951452243a42eb2865fbc21c32dd2c4"
+    },
+    {
+      "placeId": "chinese-pavilion",
+      "path": "portrait-chinese-pavilion-v1.png",
+      "width": 154,
+      "height": 93,
+      "bytes": 5294,
+      "sha256": "68a65f134699b051299eda6a98ab7e120dc504239fb5a26f96503da6674c2bb4"
+    },
+    {
+      "placeId": "international-teaching",
+      "path": "portrait-international-teaching-v1.png",
+      "width": 441,
+      "height": 260,
+      "bytes": 25133,
+      "sha256": "fe36738d0906f81bc742d6635da6380dd0acc3e1afdd2398e87a3546bc7be339"
+    },
+    {
+      "placeId": "liberal-arts",
+      "path": "portrait-liberal-arts-v1.png",
+      "width": 282,
+      "height": 155,
+      "bytes": 17092,
+      "sha256": "d96ce4268528462796230fcf9172ca355d722875abef4f492f06932394c88c45"
+    },
+    {
+      "placeId": "middle-teaching",
+      "path": "portrait-middle-teaching-v1.png",
+      "width": 305,
+      "height": 149,
+      "bytes": 17430,
+      "sha256": "1acce24e6805cf08ea396b86e023c111cd3fc4bd65e9c7e7a6f32c8500879cf7"
+    },
+    {
+      "placeId": "south-boys-dormitory",
+      "path": "portrait-south-boys-dormitory-v1.png",
+      "width": 299,
+      "height": 144,
+      "bytes": 16676,
+      "sha256": "a53fa3b054fdd229c58cd21e40a9fe256dbc325354da9a281617d7015b5b6cac"
+    },
+    {
+      "placeId": "south-primary-dormitory",
+      "path": "portrait-south-primary-dormitory-v1.png",
+      "width": 348,
+      "height": 159,
+      "bytes": 18273,
+      "sha256": "c7816a1a7ae9864bf9dcdb4db208b3ea9310962cb3028c2ab743774c1559ace9"
+    },
+    {
+      "placeId": "south-dining",
+      "path": "portrait-south-dining-v1.png",
+      "width": 319,
+      "height": 202,
+      "bytes": 23961,
+      "sha256": "65089fb96bf958434dfa62643fa58010ddf9caadc23f94337fce500a15aa99a4"
+    },
+    {
+      "placeId": "south-girls-dormitory",
+      "path": "portrait-south-girls-dormitory-v1.png",
+      "width": 196,
+      "height": 149,
+      "bytes": 9783,
+      "sha256": "d23398103463c95cea0bc6a8241f85898cdf4518bf1c6df153061f26dd037baa"
+    },
+    {
+      "placeId": "language-training",
+      "path": "portrait-language-training-v1.png",
+      "width": 190,
+      "height": 123,
+      "bytes": 7293,
+      "sha256": "a35d5db2e675fde2ae919c3375fb899ae91c298474eb6f87eb56e7c63d1dddb7"
+    },
+    {
+      "placeId": "south-gatehouse",
+      "path": "portrait-south-gatehouse-v1.png",
+      "width": 209,
+      "height": 139,
+      "bytes": 8020,
+      "sha256": "5f5ece0f840977cdfa639270cc8748dd8d2aab78f433e7e97380395b10f3d678"
+    },
+    {
+      "placeId": "main-gate",
+      "path": "portrait-main-gate-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 1347,
+      "sha256": "29de7bc1e5185df913722d77fd724e50fd225cfdae18245c4dccb5fb69a4a659"
+    },
+    {
+      "placeId": "cultural-garden",
+      "path": "portrait-cultural-garden-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 890,
+      "sha256": "916fada4c3cc0975d96bbaf09c00cbe5a51b9994aaf2121ea13af730dc84af4f"
+    },
+    {
+      "placeId": "ecological-garden",
+      "path": "portrait-ecological-garden-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 890,
+      "sha256": "916fada4c3cc0975d96bbaf09c00cbe5a51b9994aaf2121ea13af730dc84af4f"
+    },
+    {
+      "placeId": "athletics-field",
+      "path": "portrait-athletics-field-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 1174,
+      "sha256": "cc9614535b32e3b0880ecd8c357e5928a0486e080301cbf30263af3a552abe61"
+    },
+    {
+      "placeId": "tennis-courts",
+      "path": "portrait-tennis-courts-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 890,
+      "sha256": "916fada4c3cc0975d96bbaf09c00cbe5a51b9994aaf2121ea13af730dc84af4f"
+    },
+    {
+      "placeId": "river-bridge",
+      "path": "portrait-river-bridge-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 1041,
+      "sha256": "9555660407631ab2640ff763735b4514e929ef446af56ba96c0a824b9be9b2fa"
+    },
+    {
+      "placeId": "south-basketball",
+      "path": "portrait-south-basketball-v1.png",
+      "width": 240,
+      "height": 160,
+      "bytes": 890,
+      "sha256": "916fada4c3cc0975d96bbaf09c00cbe5a51b9994aaf2121ea13af730dc84af4f"
+    }
+  ],
+  "objects": [
+    {
+      "owner": 1,
+      "id": "primary-dormitory",
+      "placeId": "primary-dormitory",
+      "kind": "building",
+      "name": "小学宿舍楼",
+      "code": "N1",
+      "bounds": [
+        -193.44000000000003,
+        -177.46769291467763,
+        -56.78400000000001,
+        -92.976
+      ],
+      "groundRings": [
+        [
+          [
+            13.6,
+            -261.6
+          ],
+          [
+            152,
+            -261.6
+          ],
+          [
+            152,
+            -224.8
+          ],
+          [
+            13.6,
+            -224.8
+          ]
+        ]
+      ],
+      "sourceHeight": 16.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "north-dorm",
+        "floors": 5,
+        "height": 16.92,
+        "wallHeight": 16.92
+      },
+      "architectureKind": "north-dorm",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547783",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547789",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623755"
+      ],
+      "footprintArea": 5093.120000000005,
+      "triangulationDeviation": 3.662145563761082e-14,
+      "meshVertices": 660,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-primary-dormitory-v1.png"
+    },
+    {
+      "owner": 2,
+      "id": "boys-dormitory",
+      "placeId": "boys-dormitory",
+      "kind": "building",
+      "name": "男生宿舍楼",
+      "code": "N2",
+      "bounds": [
+        -121.056,
+        -158.74769291467763,
+        -31.200000000000003,
+        -97.656
+      ],
+      "groundRings": [
+        [
+          [
+            60,
+            -215.2
+          ],
+          [
+            150.4,
+            -215.2
+          ],
+          [
+            150.4,
+            -190.4
+          ],
+          [
+            60,
+            -190.4
+          ]
+        ]
+      ],
+      "sourceHeight": 16.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "louver-dorm",
+        "floors": 5,
+        "height": 16.92,
+        "wallHeight": 16.92
+      },
+      "architectureKind": "louver-dorm",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38569694",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547782",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547783"
+      ],
+      "footprintArea": 2241.9199999999946,
+      "triangulationDeviation": 7.457292234388424e-15,
+      "meshVertices": 240,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-boys-dormitory-v1.png"
+    },
+    {
+      "owner": 3,
+      "id": "girls-dormitory",
+      "placeId": "girls-dormitory",
+      "kind": "building",
+      "name": "女生宿舍楼",
+      "code": "N3",
+      "bounds": [
+        -93.60000000000001,
+        -145.01969291467762,
+        -4.367999999999996,
+        -84.24000000000001
+      ],
+      "groundRings": [
+        [
+          [
+            60,
+            -180
+          ],
+          [
+            150.4,
+            -180
+          ],
+          [
+            150.4,
+            -156
+          ],
+          [
+            60,
+            -156
+          ]
+        ]
+      ],
+      "sourceHeight": 16.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "portico-dorm",
+        "floors": 5,
+        "height": 16.92,
+        "wallHeight": 16.92
+      },
+      "architectureKind": "portico-dorm",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547791",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547781",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38569694"
+      ],
+      "footprintArea": 2169.5999999999985,
+      "triangulationDeviation": 9.248825889432911e-14,
+      "meshVertices": 474,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-girls-dormitory-v1.png"
+    },
+    {
+      "owner": 4,
+      "id": "dining-hall",
+      "placeId": "dining-hall",
+      "kind": "building",
+      "name": "主校区食堂",
+      "code": "N9",
+      "bounds": [
+        -141.024,
+        -112.90812771631336,
+        -88.199904,
+        -75.62567999999999
+      ],
+      "groundRings": [
+        [
+          [
+            30.4,
+            -211.2
+          ],
+          [
+            49.6,
+            -211.2
+          ],
+          [
+            49.6,
+            -176.8
+          ],
+          [
+            44,
+            -176.8
+          ],
+          [
+            44,
+            -160.8
+          ],
+          [
+            35.2,
+            -160.8
+          ],
+          [
+            35.2,
+            -176.8
+          ],
+          [
+            30.4,
+            -176.8
+          ]
+        ]
+      ],
+      "sourceHeight": 11.72,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "north-dining",
+        "floors": 3,
+        "height": 11.72,
+        "wallHeight": 11.72
+      },
+      "architectureKind": "north-dining",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38540111",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38540112",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38540113"
+      ],
+      "footprintArea": 801.2800000000007,
+      "triangulationDeviation": 2.092041801836007e-15,
+      "meshVertices": 222,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-dining-hall-v1.png"
+    },
+    {
+      "owner": 5,
+      "id": "primary-teaching",
+      "placeId": "primary-teaching",
+      "kind": "building",
+      "name": "小学教学楼与钢琴楼",
+      "code": "N4",
+      "bounds": [
+        -69.88799999999999,
+        -127.96744041546404,
+        30.576000000000004,
+        -70.824
+      ],
+      "groundRings": [
+        [
+          [
+            56,
+            -145.6
+          ],
+          [
+            128.8,
+            -145.6
+          ],
+          [
+            128.8,
+            -140.8
+          ],
+          [
+            152,
+            -140.8
+          ],
+          [
+            152,
+            -112.8
+          ],
+          [
+            128.8,
+            -112.8
+          ],
+          [
+            128.8,
+            -125.6
+          ],
+          [
+            56,
+            -125.6
+          ]
+        ]
+      ],
+      "sourceHeight": 14.42,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "teaching-wing",
+        "floors": 4,
+        "height": 14.42,
+        "wallHeight": 14.42
+      },
+      "architectureKind": "teaching-wing",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38548726",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547787"
+      ],
+      "footprintArea": 2105.6000000000026,
+      "triangulationDeviation": 5.000666732541322e-15,
+      "meshVertices": 222,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-primary-teaching-v1.png"
+    },
+    {
+      "owner": 6,
+      "id": "library",
+      "placeId": "library",
+      "kind": "building",
+      "name": "图书馆",
+      "code": "N5-L",
+      "bounds": [
+        -45.026202,
+        -68.463886916565,
+        -10.944959999999998,
+        -41.134899000000004
+      ],
+      "groundRings": [
+        [
+          [
+            40.16,
+            -95.2
+          ],
+          [
+            53.6,
+            -95.2
+          ],
+          [
+            53.6,
+            -68
+          ],
+          [
+            40.16,
+            -68
+          ],
+          [
+            38.41199,
+            -68.26132
+          ],
+          [
+            36.73116,
+            -69.03524
+          ],
+          [
+            35.18209,
+            -70.29201
+          ],
+          [
+            33.82432,
+            -71.98335
+          ],
+          [
+            32.71003,
+            -74.04424
+          ],
+          [
+            31.88204,
+            -76.39551
+          ],
+          [
+            31.37216,
+            -78.94677
+          ],
+          [
+            31.2,
+            -81.6
+          ],
+          [
+            31.37216,
+            -84.25323
+          ],
+          [
+            31.88204,
+            -86.80449
+          ],
+          [
+            32.71003,
+            -89.15576
+          ],
+          [
+            33.82432,
+            -91.21665
+          ],
+          [
+            35.18209,
+            -92.90799
+          ],
+          [
+            36.73116,
+            -94.16476
+          ],
+          [
+            38.41199,
+            -94.93868
+          ],
+          [
+            40.16,
+            -95.2
+          ]
+        ]
+      ],
+      "sourceHeight": 10.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "round-library",
+        "floors": 3,
+        "height": 10.92,
+        "wallHeight": 10.92
+      },
+      "architectureKind": "round-library",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547780",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547785"
+      ],
+      "footprintArea": 555.7514488640991,
+      "triangulationDeviation": 1.2072470560236642e-15,
+      "meshVertices": 360,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-library-v1.png"
+    },
+    {
+      "owner": 7,
+      "id": "primary-complex",
+      "placeId": "primary-complex",
+      "kind": "building",
+      "name": "小学综合楼",
+      "code": "N5-A",
+      "bounds": [
+        -36.816,
+        -93.21450061540112,
+        26.207999999999995,
+        -47.736000000000004
+      ],
+      "groundRings": [
+        [
+          [
+            55.2,
+            -102.4
+          ],
+          [
+            100.8,
+            -102.4
+          ],
+          [
+            100.8,
+            -67.2
+          ],
+          [
+            55.2,
+            -67.2
+          ]
+        ]
+      ],
+      "sourceHeight": 14.62,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "teaching-wing",
+        "floors": 4,
+        "height": 14.62,
+        "wallHeight": 14.62
+      },
+      "architectureKind": "teaching-wing",
+      "appearanceConfidence": "shared-complex-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547785",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547780"
+      ],
+      "footprintArea": 1605.1199999999994,
+      "triangulationDeviation": 2.2984042437515784e-15,
+      "meshVertices": 180,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-primary-complex-v1.png"
+    },
+    {
+      "owner": 8,
+      "id": "laboratory",
+      "placeId": "laboratory",
+      "kind": "building",
+      "name": "实验楼",
+      "code": "N5-B",
+      "bounds": [
+        0.6239999999999978,
+        -112.55850061540113,
+        64.896,
+        -66.456
+      ],
+      "groundRings": [
+        [
+          [
+            103.2,
+            -102.4
+          ],
+          [
+            150.4,
+            -102.4
+          ],
+          [
+            150.4,
+            -67.2
+          ],
+          [
+            103.2,
+            -67.2
+          ]
+        ]
+      ],
+      "sourceHeight": 14.62,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "laboratory-wing",
+        "floors": 4,
+        "height": 14.62,
+        "wallHeight": 14.62
+      },
+      "architectureKind": "laboratory-wing",
+      "appearanceConfidence": "shared-complex-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547785",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547780"
+      ],
+      "footprintArea": 1661.4400000000005,
+      "triangulationDeviation": 2.843214213109014e-15,
+      "meshVertices": 150,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-laboratory-v1.png"
+    },
+    {
+      "owner": 9,
+      "id": "art-building",
+      "placeId": "art-building",
+      "kind": "building",
+      "name": "艺术楼",
+      "code": "N6-A",
+      "bounds": [
+        7.488000000000001,
+        -72.30341701653354,
+        68.01599999999999,
+        -31.512
+      ],
+      "groundRings": [
+        [
+          [
+            54.4,
+            -44.8
+          ],
+          [
+            72.8,
+            -44.8
+          ],
+          [
+            72.8,
+            -49.6
+          ],
+          [
+            108.8,
+            -49.6
+          ],
+          [
+            108.8,
+            -21.6
+          ],
+          [
+            72.8,
+            -21.6
+          ],
+          [
+            72.8,
+            -26.4
+          ],
+          [
+            54.4,
+            -26.4
+          ]
+        ]
+      ],
+      "sourceHeight": 11.02,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "teaching-wing",
+        "floors": 3,
+        "height": 11.02,
+        "wallHeight": 11.02
+      },
+      "architectureKind": "teaching-wing",
+      "appearanceConfidence": "shared-complex-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38540123",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547784"
+      ],
+      "footprintArea": 1346.559999999999,
+      "triangulationDeviation": 6.460945463262397e-16,
+      "meshVertices": 192,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-art-building-v1.png"
+    },
+    {
+      "owner": 10,
+      "id": "middle-complex",
+      "placeId": "middle-complex",
+      "kind": "building",
+      "name": "中学综合楼",
+      "code": "N6-B",
+      "bounds": [
+        53.66400000000001,
+        -90.33638021552696,
+        105.45600000000002,
+        -50.856
+      ],
+      "groundRings": [
+        [
+          [
+            119.2,
+            -50.4
+          ],
+          [
+            146.4,
+            -50.4
+          ],
+          [
+            146.4,
+            -11.2
+          ],
+          [
+            119.2,
+            -11.2
+          ]
+        ]
+      ],
+      "sourceHeight": 14.85,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "main-complex",
+        "floors": 4,
+        "height": 14.85,
+        "wallHeight": 14.85
+      },
+      "architectureKind": "main-complex",
+      "appearanceConfidence": "shared-complex-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38540123",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38547784"
+      ],
+      "footprintArea": 1066.2399999999998,
+      "triangulationDeviation": 1.345560538518866e-14,
+      "meshVertices": 294,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-middle-complex-v1.png"
+    },
+    {
+      "owner": 11,
+      "id": "senior-teaching",
+      "placeId": "senior-teaching",
+      "kind": "building",
+      "name": "高中综合楼",
+      "code": "N7",
+      "bounds": [
+        69.264,
+        -71.99850061540113,
+        136.656,
+        -24.336000000000002
+      ],
+      "groundRings": [
+        [
+          [
+            87.2,
+            1.6
+          ],
+          [
+            150.4,
+            1.6
+          ],
+          [
+            150.4,
+            24.8
+          ],
+          [
+            87.2,
+            24.8
+          ]
+        ]
+      ],
+      "sourceHeight": 14.62,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "teaching-wing",
+        "floors": 4,
+        "height": 14.62,
+        "wallHeight": 14.62
+      },
+      "architectureKind": "teaching-wing",
+      "appearanceConfidence": "interior-only",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130608866"
+      ],
+      "footprintArea": 1466.2400000000005,
+      "triangulationDeviation": 1.0739100970800183e-15,
+      "meshVertices": 150,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-senior-teaching-v1.png"
+    },
+    {
+      "owner": 12,
+      "id": "gymnasium",
+      "placeId": "gymnasium",
+      "kind": "building",
+      "name": "综合体育馆",
+      "code": "N8-A",
+      "bounds": [
+        91.104,
+        -54.07347989688585,
+        169.104,
+        -5.615999999999997
+      ],
+      "groundRings": [
+        [
+          [
+            81.6,
+            35.2
+          ],
+          [
+            149.6,
+            35.2
+          ],
+          [
+            149.6,
+            67.2
+          ],
+          [
+            81.6,
+            67.2
+          ]
+        ]
+      ],
+      "sourceHeight": 12.599999999999998,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 2.7,
+        "architectureKind": "sports-hall",
+        "floors": 2,
+        "height": 12.599999999999998,
+        "wallHeight": 12.599999999999998
+      },
+      "architectureKind": "sports-hall",
+      "appearanceConfidence": "exterior-context-and-interior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623761",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623756",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130627027"
+      ],
+      "footprintArea": 2176.000000000002,
+      "triangulationDeviation": 1.0389787663604391e-15,
+      "meshVertices": 234,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-gymnasium-v1.png"
+    },
+    {
+      "owner": 13,
+      "id": "swimming-hall",
+      "placeId": "swimming-hall",
+      "kind": "building",
+      "name": "游泳馆",
+      "code": "N8-B",
+      "bounds": [
+        119.80799999999999,
+        -38.93793809745206,
+        199.056,
+        8.423999999999998
+      ],
+      "groundRings": [
+        [
+          [
+            84,
+            69.6
+          ],
+          [
+            149.6,
+            69.6
+          ],
+          [
+            149.6,
+            105.6
+          ],
+          [
+            84,
+            105.6
+          ]
+        ]
+      ],
+      "sourceHeight": 10.8,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 2.7,
+        "architectureKind": "pool-hall",
+        "floors": 2,
+        "height": 10.8,
+        "wallHeight": 10.8
+      },
+      "architectureKind": "pool-hall",
+      "appearanceConfidence": "exterior-context-and-interior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623761",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623760",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623757"
+      ],
+      "footprintArea": 2361.5999999999995,
+      "triangulationDeviation": 1.010727789599238e-15,
+      "meshVertices": 234,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-swimming-hall-v1.png"
+    },
+    {
+      "owner": 14,
+      "id": "table-tennis-dome",
+      "placeId": "table-tennis-dome",
+      "kind": "building",
+      "name": "乒羽中心",
+      "code": "N10-A",
+      "bounds": [
+        165.54529680000002,
+        -85.86679856724699,
+        213.2227032,
+        -54.3806484
+      ],
+      "groundRings": [
+        [
+          [
+            231.2,
+            36.4
+          ],
+          [
+            231.11089,
+            38.01852
+          ],
+          [
+            230.84508,
+            39.60936
+          ],
+          [
+            230.40713,
+            41.14527
+          ],
+          [
+            229.80452,
+            42.6
+          ],
+          [
+            229.04757,
+            43.94864
+          ],
+          [
+            228.14922,
+            45.16812
+          ],
+          [
+            227.12486,
+            46.23758
+          ],
+          [
+            225.992,
+            47.13872
+          ],
+          [
+            224.77003,
+            47.85611
+          ],
+          [
+            223.47986,
+            48.37748
+          ],
+          [
+            222.14356,
+            48.69392
+          ],
+          [
+            220.784,
+            48.8
+          ],
+          [
+            190.65644,
+            48.69392
+          ],
+          [
+            189.32014,
+            48.37748
+          ],
+          [
+            188.02997,
+            47.85611
+          ],
+          [
+            186.808,
+            47.13872
+          ],
+          [
+            185.67514,
+            46.23758
+          ],
+          [
+            184.65078,
+            45.16812
+          ],
+          [
+            183.75243,
+            43.94864
+          ],
+          [
+            182.99548,
+            42.6
+          ],
+          [
+            182.39287,
+            41.14527
+          ],
+          [
+            181.95492,
+            39.60936
+          ],
+          [
+            181.68911,
+            38.01852
+          ],
+          [
+            181.6,
+            36.4
+          ],
+          [
+            181.68911,
+            34.78148
+          ],
+          [
+            181.95492,
+            33.19064
+          ],
+          [
+            182.39287,
+            31.65473
+          ],
+          [
+            182.99548,
+            30.2
+          ],
+          [
+            183.75243,
+            28.85136
+          ],
+          [
+            184.65078,
+            27.63188
+          ],
+          [
+            185.67514,
+            26.56242
+          ],
+          [
+            186.808,
+            25.66128
+          ],
+          [
+            188.02997,
+            24.94389
+          ],
+          [
+            189.32014,
+            24.42252
+          ],
+          [
+            190.65644,
+            24.10608
+          ],
+          [
+            192.016,
+            24
+          ],
+          [
+            222.14356,
+            24.10608
+          ],
+          [
+            223.47986,
+            24.42252
+          ],
+          [
+            224.77003,
+            24.94389
+          ],
+          [
+            225.992,
+            25.66128
+          ],
+          [
+            227.12486,
+            26.56242
+          ],
+          [
+            228.14922,
+            27.63188
+          ],
+          [
+            229.04757,
+            28.85136
+          ],
+          [
+            229.80452,
+            30.2
+          ],
+          [
+            230.40713,
+            31.65473
+          ],
+          [
+            230.84508,
+            33.19064
+          ],
+          [
+            231.11089,
+            34.78148
+          ]
+        ]
+      ],
+      "sourceHeight": 13,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "membrane",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "air-dome",
+        "floors": 1,
+        "height": 13,
+        "wallHeight": 13
+      },
+      "architectureKind": "air-dome",
+      "appearanceConfidence": "exterior-context-and-interior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623756",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=40671541"
+      ],
+      "footprintArea": 1114.9999902555965,
+      "triangulationDeviation": 1.6136819280458676e-15,
+      "meshVertices": 5034,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-table-tennis-dome-v1.png"
+    },
+    {
+      "owner": 15,
+      "id": "fencing-center",
+      "placeId": "fencing-center",
+      "kind": "building",
+      "name": "击剑中心",
+      "code": "N10-B",
+      "bounds": [
+        206.09259839999999,
+        -97.73196577073472,
+        239.44340159999996,
+        -74.6542992
+      ],
+      "groundRings": [
+        [
+          [
+            263.2,
+            36.4
+          ],
+          [
+            263.14251,
+            38.01852
+          ],
+          [
+            262.97102,
+            39.60936
+          ],
+          [
+            262.68847,
+            41.14527
+          ],
+          [
+            262.29969,
+            42.6
+          ],
+          [
+            261.81133,
+            43.94864
+          ],
+          [
+            261.23176,
+            45.16812
+          ],
+          [
+            260.57088,
+            46.23758
+          ],
+          [
+            259.84,
+            47.13872
+          ],
+          [
+            259.05163,
+            47.85611
+          ],
+          [
+            258.21926,
+            48.37748
+          ],
+          [
+            257.35714,
+            48.69392
+          ],
+          [
+            256.48,
+            48.8
+          ],
+          [
+            241.04286,
+            48.69392
+          ],
+          [
+            240.18074,
+            48.37748
+          ],
+          [
+            239.34837,
+            47.85611
+          ],
+          [
+            238.56,
+            47.13872
+          ],
+          [
+            237.82912,
+            46.23758
+          ],
+          [
+            237.16824,
+            45.16812
+          ],
+          [
+            236.58867,
+            43.94864
+          ],
+          [
+            236.10031,
+            42.6
+          ],
+          [
+            235.71153,
+            41.14527
+          ],
+          [
+            235.42898,
+            39.60936
+          ],
+          [
+            235.25749,
+            38.01852
+          ],
+          [
+            235.2,
+            36.4
+          ],
+          [
+            235.25749,
+            34.78148
+          ],
+          [
+            235.42898,
+            33.19064
+          ],
+          [
+            235.71153,
+            31.65473
+          ],
+          [
+            236.10031,
+            30.2
+          ],
+          [
+            236.58867,
+            28.85136
+          ],
+          [
+            237.16824,
+            27.63188
+          ],
+          [
+            237.82912,
+            26.56242
+          ],
+          [
+            238.56,
+            25.66128
+          ],
+          [
+            239.34837,
+            24.94389
+          ],
+          [
+            240.18074,
+            24.42252
+          ],
+          [
+            241.04286,
+            24.10608
+          ],
+          [
+            241.92,
+            24
+          ],
+          [
+            257.35714,
+            24.10608
+          ],
+          [
+            258.21926,
+            24.42252
+          ],
+          [
+            259.05163,
+            24.94389
+          ],
+          [
+            259.84,
+            25.66128
+          ],
+          [
+            260.57088,
+            26.56242
+          ],
+          [
+            261.23176,
+            27.63188
+          ],
+          [
+            261.81133,
+            28.85136
+          ],
+          [
+            262.29969,
+            30.2
+          ],
+          [
+            262.68847,
+            31.65473
+          ],
+          [
+            262.97102,
+            33.19064
+          ],
+          [
+            263.14251,
+            34.78148
+          ]
+        ]
+      ],
+      "sourceHeight": 11,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "membrane",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "air-dome",
+        "floors": 1,
+        "height": 11,
+        "wallHeight": 11
+      },
+      "architectureKind": "air-dome",
+      "appearanceConfidence": "exterior-context-and-interior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130623756",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=40671543"
+      ],
+      "footprintArea": 620.5791472177989,
+      "triangulationDeviation": 1.1693954751293425e-15,
+      "meshVertices": 4968,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-fencing-center-v1.png"
+    },
+    {
+      "owner": 16,
+      "id": "sports-service",
+      "placeId": "sports-service",
+      "kind": "building",
+      "name": "体育活动用房",
+      "code": "N12",
+      "bounds": [
+        177.84,
+        -6.6483100187354625,
+        240.24,
+        28.392000000000007
+      ],
+      "groundRings": [
+        [
+          [
+            84,
+            144
+          ],
+          [
+            151.2,
+            144
+          ],
+          [
+            151.2,
+            156.8
+          ],
+          [
+            84,
+            156.8
+          ]
+        ]
+      ],
+      "sourceHeight": 4.0200000000000005,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "unverified-annex",
+        "floors": 1,
+        "height": 4.0200000000000005,
+        "wallHeight": 4.0200000000000005
+      },
+      "architectureKind": "unverified-annex",
+      "appearanceConfidence": "unverified-exterior",
+      "architectureSources": [],
+      "footprintArea": 860.1599999999999,
+      "triangulationDeviation": 9.251858538542972e-16,
+      "meshVertices": 60,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-sports-service-v1.png"
+    },
+    {
+      "owner": 17,
+      "id": "chinese-pavilion",
+      "placeId": "chinese-pavilion",
+      "kind": "building",
+      "name": "中华文化园亭廊",
+      "code": "G1",
+      "bounds": [
+        206.544,
+        32.6235796813589,
+        241.00752,
+        51.79200000000001
+      ],
+      "groundRings": [
+        [
+          [
+            75.2,
+            189.6
+          ],
+          [
+            100.8,
+            189.6
+          ],
+          [
+            100.8,
+            208
+          ],
+          [
+            75.2,
+            208
+          ]
+        ]
+      ],
+      "sourceHeight": 5.9,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "pavilion",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "chinese-courtyard",
+        "floors": 1,
+        "height": 5.9,
+        "wallHeight": 5.9
+      },
+      "architectureKind": "chinese-courtyard",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38553235",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38553236",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38553239",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=38553240"
+      ],
+      "footprintArea": 471.0399999999963,
+      "triangulationDeviation": 7.067642093082124e-14,
+      "meshVertices": 8796,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-chinese-pavilion-v1.png"
+    },
+    {
+      "owner": 18,
+      "id": "international-teaching",
+      "placeId": "international-teaching",
+      "kind": "building",
+      "name": "国际教学楼",
+      "code": "S4",
+      "bounds": [
+        -38.063999999999986,
+        121.31542578258572,
+        68.01599999999999,
+        182.208
+      ],
+      "groundRings": [
+        [
+          [
+            -245.6,
+            196.8
+          ],
+          [
+            -134.4,
+            196.8
+          ],
+          [
+            -134.4,
+            221.6
+          ],
+          [
+            -245.6,
+            221.6
+          ]
+        ]
+      ],
+      "sourceHeight": 9.1,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "international-low",
+        "floors": 2,
+        "height": 9.1,
+        "wallHeight": 9.1
+      },
+      "architectureKind": "international-low",
+      "appearanceConfidence": "partial-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585917",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585913"
+      ],
+      "footprintArea": 2757.760000000002,
+      "triangulationDeviation": 1.6031688037700768e-14,
+      "meshVertices": 150,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-international-teaching-v1.png"
+    },
+    {
+      "owner": 19,
+      "id": "liberal-arts",
+      "placeId": "liberal-arts",
+      "kind": "building",
+      "name": "文理楼",
+      "code": "S5",
+      "bounds": [
+        -74.02824779999999,
+        126.24141358374956,
+        -7.75138260000002,
+        160.9376106
+      ],
+      "groundRings": [
+        [
+          [
+            -242.45597,
+            150.38389
+          ],
+          [
+            -189.34255,
+            165.67411
+          ],
+          [
+            -193.77185,
+            181.0601
+          ],
+          [
+            -197.62105,
+            181.94419
+          ],
+          [
+            -201.44991,
+            182.75758
+          ],
+          [
+            -205.23884,
+            183.43228
+          ],
+          [
+            -208.96981,
+            183.90565
+          ],
+          [
+            -212.62701,
+            184.12277
+          ],
+          [
+            -216.19747,
+            184.03857
+          ],
+          [
+            -219.67154,
+            183.61956
+          ],
+          [
+            -223.04329,
+            182.84511
+          ],
+          [
+            -226.31072,
+            181.70828
+          ],
+          [
+            -229.47582,
+            180.21601
+          ],
+          [
+            -232.54454,
+            178.38893
+          ],
+          [
+            -235.52652,
+            176.26054
+          ],
+          [
+            -238.43473,
+            173.87589
+          ],
+          [
+            -241.28497,
+            171.28991
+          ],
+          [
+            -244.0953,
+            168.56524
+          ],
+          [
+            -246.88527,
+            165.76988
+          ]
+        ]
+      ],
+      "sourceHeight": 11.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "stone",
+        "window": "ribbon",
+        "roof": 0,
+        "architectureKind": "curved-stone",
+        "floors": 3,
+        "height": 11.92,
+        "wallHeight": 11.92
+      },
+      "architectureKind": "curved-stone",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585909",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585916"
+      ],
+      "footprintArea": 1229.1041363742006,
+      "triangulationDeviation": 4.978219370064259e-15,
+      "meshVertices": 525,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-liberal-arts-v1.png"
+    },
+    {
+      "owner": 20,
+      "id": "middle-teaching",
+      "placeId": "middle-teaching",
+      "kind": "building",
+      "name": "中学教学楼",
+      "code": "S6",
+      "bounds": [
+        -108.011007,
+        93.29645218374958,
+        -35.8951476,
+        126.4932708
+      ],
+      "groundRings": [
+        [
+          [
+            -219.92393,
+            84.51672
+          ],
+          [
+            -164,
+            106.4
+          ],
+          [
+            -169.50316,
+            120.46363
+          ],
+          [
+            -173.65643,
+            120.77754
+          ],
+          [
+            -177.78441,
+            121.02682
+          ],
+          [
+            -181.86278,
+            121.14934
+          ],
+          [
+            -185.86915,
+            121.08782
+          ],
+          [
+            -189.78386,
+            120.79208
+          ],
+          [
+            -193.59079,
+            120.22092
+          ],
+          [
+            -197.27798,
+            119.34372
+          ],
+          [
+            -200.83803,
+            118.14164
+          ],
+          [
+            -204.26847,
+            116.60831
+          ],
+          [
+            -207.57178,
+            114.7501
+          ],
+          [
+            -210.75533,
+            112.58585
+          ],
+          [
+            -213.83112,
+            110.14618
+          ],
+          [
+            -216.81524,
+            107.47229
+          ],
+          [
+            -219.72736,
+            104.61436
+          ],
+          [
+            -222.58987,
+            101.62967
+          ],
+          [
+            -225.4271,
+            98.58035
+          ]
+        ]
+      ],
+      "sourceHeight": 11.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "stone",
+        "window": "ribbon",
+        "roof": 0,
+        "architectureKind": "curved-stone",
+        "floors": 3,
+        "height": 11.92,
+        "wallHeight": 11.92
+      },
+      "architectureKind": "curved-stone",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585910",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585911",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585916"
+      ],
+      "footprintArea": 1259.6514811153065,
+      "triangulationDeviation": 1.749081463993491e-15,
+      "meshVertices": 525,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-middle-teaching-v1.png"
+    },
+    {
+      "owner": 21,
+      "id": "south-boys-dormitory",
+      "placeId": "south-boys-dormitory",
+      "kind": "building",
+      "name": "南岸男生宿舍楼",
+      "code": "S7",
+      "bounds": [
+        -27.118049399999997,
+        80.66519499220628,
+        43.5574152,
+        112.6342854
+      ],
+      "groundRings": [
+        [
+          [
+            -151.12031,
+            119.35502
+          ],
+          [
+            -96.8,
+            142.4
+          ],
+          [
+            -102.16606,
+            155.04858
+          ],
+          [
+            -106.20271,
+            155.12068
+          ],
+          [
+            -110.2147,
+            155.13465
+          ],
+          [
+            -114.17832,
+            155.03462
+          ],
+          [
+            -118.07173,
+            154.76908
+          ],
+          [
+            -121.87576,
+            154.29287
+          ],
+          [
+            -125.57471,
+            153.56895
+          ],
+          [
+            -129.15688,
+            152.5698
+          ],
+          [
+            -132.6151,
+            151.27844
+          ],
+          [
+            -135.94692,
+            149.68917
+          ],
+          [
+            -139.15479,
+            147.80771
+          ],
+          [
+            -142.24588,
+            145.651
+          ],
+          [
+            -145.23189,
+            143.24659
+          ],
+          [
+            -148.12852,
+            140.63151
+          ],
+          [
+            -150.95494,
+            137.85092
+          ],
+          [
+            -153.73298,
+            134.95632
+          ],
+          [
+            -156.48638,
+            132.0036
+          ]
+        ]
+      ],
+      "sourceHeight": 12.47,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "stone",
+        "window": "ribbon",
+        "roof": 0,
+        "architectureKind": "curved-stone",
+        "floors": 3,
+        "height": 12.47,
+        "wallHeight": 12.47
+      },
+      "architectureKind": "curved-stone",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585912",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585911"
+      ],
+      "footprintArea": 1126.056613594954,
+      "triangulationDeviation": 2.8087151945978065e-15,
+      "meshVertices": 525,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-south-boys-dormitory-v1.png"
+    },
+    {
+      "owner": 22,
+      "id": "south-primary-dormitory",
+      "placeId": "south-primary-dormitory",
+      "kind": "building",
+      "name": "南岸小学宿舍楼",
+      "code": "S1",
+      "bounds": [
+        -15.600000000000001,
+        59.57705288349792,
+        67.39200000000001,
+        95.16
+      ],
+      "groundRings": [
+        [
+          [
+            -118.4,
+            98.4
+          ],
+          [
+            -52,
+            128
+          ],
+          [
+            -60,
+            146.4
+          ],
+          [
+            -127.2,
+            116.8
+          ]
+        ]
+      ],
+      "sourceHeight": 11.12,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "teaching-wing",
+        "floors": 3,
+        "height": 11.12,
+        "wallHeight": 11.12
+      },
+      "architectureKind": "teaching-wing",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585907",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585908"
+      ],
+      "footprintArea": 1477.7600000000002,
+      "triangulationDeviation": 2.8432834446948387e-15,
+      "meshVertices": 150,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-south-primary-dormitory-v1.png"
+    },
+    {
+      "owner": 23,
+      "id": "south-dining",
+      "placeId": "south-dining",
+      "kind": "building",
+      "name": "南岸食堂",
+      "code": "S2",
+      "bounds": [
+        112.32000000000001,
+        84.5947609028625,
+        187.824,
+        131.04
+      ],
+      "groundRings": [
+        [
+          [
+            -79.2,
+            223.2
+          ],
+          [
+            -16,
+            223.2
+          ],
+          [
+            -16,
+            256.8
+          ],
+          [
+            -79.2,
+            256.8
+          ]
+        ]
+      ],
+      "sourceHeight": 12.2,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "south-dining",
+        "floors": 2,
+        "height": 12.2,
+        "wallHeight": 12.2
+      },
+      "architectureKind": "south-dining",
+      "appearanceConfidence": "multi-view-exterior",
+      "architectureSources": [
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585908",
+        "https://720yun.com/t/b2vkue1es1q?scene_id=130585920"
+      ],
+      "footprintArea": 2123.520000000004,
+      "triangulationDeviation": 5.656907784049177e-16,
+      "meshVertices": 264,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-south-dining-v1.png"
+    },
+    {
+      "owner": 24,
+      "id": "south-girls-dormitory",
+      "placeId": "south-girls-dormitory",
+      "kind": "building",
+      "name": "南岸女生宿舍楼",
+      "code": "S3",
+      "bounds": [
+        82.368,
+        110.12105288349792,
+        127.29599999999999,
+        143.208
+      ],
+      "groundRings": [
+        [
+          [
+            -121.6,
+            227.2
+          ],
+          [
+            -82.4,
+            227.2
+          ],
+          [
+            -82.4,
+            245.6
+          ],
+          [
+            -121.6,
+            245.6
+          ]
+        ]
+      ],
+      "sourceHeight": 11.12,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "unverified-annex",
+        "floors": 3,
+        "height": 11.12,
+        "wallHeight": 11.12
+      },
+      "architectureKind": "unverified-annex",
+      "appearanceConfidence": "unverified-exterior",
+      "architectureSources": [],
+      "footprintArea": 721.2799999999988,
+      "triangulationDeviation": 9.457090538066985e-16,
+      "meshVertices": 60,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-south-girls-dormitory-v1.png"
+    },
+    {
+      "owner": 25,
+      "id": "language-training",
+      "placeId": "language-training",
+      "kind": "building",
+      "name": "网球训练馆",
+      "code": "S3-A",
+      "bounds": [
+        100.62,
+        123.8231396516829,
+        143.98800000000003,
+        150.38400000000001
+      ],
+      "groundRings": [
+        [
+          [
+            -120,
+            249.6
+          ],
+          [
+            -81.6,
+            249.6
+          ],
+          [
+            -81.6,
+            265.6
+          ],
+          [
+            -120,
+            265.6
+          ]
+        ]
+      ],
+      "sourceHeight": 6.5,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "training-hall",
+        "floors": 1,
+        "height": 6.5,
+        "wallHeight": 6.5
+      },
+      "architectureKind": "training-hall",
+      "appearanceConfidence": "unverified-exterior",
+      "architectureSources": [],
+      "footprintArea": 614.4000000000015,
+      "triangulationDeviation": 1.3403198047388486e-14,
+      "meshVertices": 102,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-language-training-v1.png"
+    },
+    {
+      "owner": 26,
+      "id": "south-gatehouse",
+      "placeId": "south-gatehouse",
+      "kind": "building",
+      "name": "南岸生活用房",
+      "code": "S10",
+      "bounds": [
+        97.34400000000001,
+        63.277317082176765,
+        145.392,
+        93.912
+      ],
+      "groundRings": [
+        [
+          [
+            -36,
+            160.8
+          ],
+          [
+            -18.4,
+            160.8
+          ],
+          [
+            -18.4,
+            204.8
+          ],
+          [
+            -36,
+            204.8
+          ]
+        ]
+      ],
+      "sourceHeight": 6.92,
+      "heightStatus": "photo-informed visual estimate; not surveyed",
+      "profile": {
+        "family": "brick",
+        "window": "regular",
+        "roof": 0,
+        "architectureKind": "unverified-annex",
+        "floors": 2,
+        "height": 6.92,
+        "wallHeight": 6.92
+      },
+      "architectureKind": "unverified-annex",
+      "appearanceConfidence": "unverified-exterior",
+      "architectureSources": [],
+      "footprintArea": 774.4000000000001,
+      "triangulationDeviation": 0,
+      "meshVertices": 60,
+      "sourceScale": 1,
+      "materialLanguage": "haidian-photo-reviewed-architecture-1.1.0",
+      "portrait": "portrait-south-gatehouse-v1.png"
+    },
+    {
+      "owner": 27,
+      "id": "haidian-tree-0",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -208.546,
+        -114.03440799748353,
+        -202.046,
+        -106.39200000000001
+      ],
+      "point": [
+        4.8,
+        -268
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 28,
+      "id": "haidian-tree-1",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -88.11400000000002,
+        -174.2504079974835,
+        -81.61400000000002,
+        -166.608
+      ],
+      "point": [
+        159.2,
+        -268
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 29,
+      "id": "haidian-tree-2",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -199.81,
+        -109.66640799748353,
+        -193.31,
+        -102.02400000000002
+      ],
+      "point": [
+        4.8,
+        -256.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 30,
+      "id": "haidian-tree-3",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -78.62800000000001,
+        -172.74831099653983,
+        -73.62800000000001,
+        -162.24
+      ],
+      "point": [
+        159.2,
+        -256.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 31,
+      "id": "haidian-tree-4",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -191.07399999999998,
+        -105.29840799748352,
+        -184.57399999999998,
+        -97.656
+      ],
+      "point": [
+        4.8,
+        -245.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 32,
+      "id": "haidian-tree-5",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -70.64200000000001,
+        -165.5144079974835,
+        -64.14200000000001,
+        -157.87199999999999
+      ],
+      "point": [
+        159.2,
+        -245.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 33,
+      "id": "haidian-tree-6",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -182.338,
+        -100.93040799748353,
+        -175.838,
+        -93.28800000000001
+      ],
+      "point": [
+        4.8,
+        -234.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 34,
+      "id": "haidian-tree-7",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -61.15600000000001,
+        -164.01231099653984,
+        -56.15600000000001,
+        -153.50400000000002
+      ],
+      "point": [
+        159.2,
+        -234.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 35,
+      "id": "haidian-tree-8",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -173.60199999999998,
+        -96.56240799748352,
+        -167.10199999999998,
+        -88.92
+      ],
+      "point": [
+        4.8,
+        -223.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 36,
+      "id": "haidian-tree-9",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -53.17,
+        -156.7784079974835,
+        -46.67,
+        -149.136
+      ],
+      "point": [
+        159.2,
+        -223.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 37,
+      "id": "haidian-tree-10",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -164.86599999999999,
+        -92.19440799748352,
+        -158.36599999999999,
+        -84.552
+      ],
+      "point": [
+        4.8,
+        -212
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 38,
+      "id": "haidian-tree-11",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -43.68400000000001,
+        -155.27631099653985,
+        -38.68400000000001,
+        -144.768
+      ],
+      "point": [
+        159.2,
+        -212
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 39,
+      "id": "haidian-tree-12",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -156.13,
+        -87.82640799748353,
+        -149.63,
+        -80.18400000000001
+      ],
+      "point": [
+        4.8,
+        -200.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 40,
+      "id": "haidian-tree-13",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -35.69800000000002,
+        -148.0424079974835,
+        -29.19800000000002,
+        -140.4
+      ],
+      "point": [
+        159.2,
+        -200.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 41,
+      "id": "haidian-tree-14",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -147.394,
+        -83.45840799748352,
+        -140.894,
+        -75.816
+      ],
+      "point": [
+        4.8,
+        -189.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 42,
+      "id": "haidian-tree-15",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -26.212000000000007,
+        -146.5403109965398,
+        -21.212000000000007,
+        -136.03199999999998
+      ],
+      "point": [
+        159.2,
+        -189.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 43,
+      "id": "haidian-tree-16",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -138.658,
+        -79.09040799748352,
+        -132.158,
+        -71.44800000000001
+      ],
+      "point": [
+        4.8,
+        -178.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 44,
+      "id": "haidian-tree-17",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -18.226000000000013,
+        -139.30640799748352,
+        -11.726000000000013,
+        -131.66400000000002
+      ],
+      "point": [
+        159.2,
+        -178.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 45,
+      "id": "haidian-tree-18",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -129.92199999999997,
+        -74.72240799748351,
+        -123.42199999999998,
+        -67.08
+      ],
+      "point": [
+        4.8,
+        -167.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 46,
+      "id": "haidian-tree-19",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -8.74,
+        -137.8043109965398,
+        -3.74,
+        -127.29599999999999
+      ],
+      "point": [
+        159.2,
+        -167.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 47,
+      "id": "haidian-tree-20",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -121.18599999999999,
+        -70.35440799748352,
+        -114.68599999999999,
+        -62.712
+      ],
+      "point": [
+        4.8,
+        -156
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 48,
+      "id": "haidian-tree-21",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -0.7540000000000089,
+        -130.5704079974835,
+        5.745999999999992,
+        -122.928
+      ],
+      "point": [
+        159.2,
+        -156
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 49,
+      "id": "haidian-tree-22",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -112.45,
+        -65.98640799748352,
+        -105.95,
+        -58.34400000000001
+      ],
+      "point": [
+        4.8,
+        -144.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 50,
+      "id": "haidian-tree-23",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        8.731999999999983,
+        -129.06831099653982,
+        13.731999999999983,
+        -118.56
+      ],
+      "point": [
+        159.2,
+        -144.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 51,
+      "id": "haidian-tree-24",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -103.71399999999998,
+        -61.61840799748352,
+        -97.21399999999998,
+        -53.976000000000006
+      ],
+      "point": [
+        4.8,
+        -133.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 52,
+      "id": "haidian-tree-25",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        16.717999999999996,
+        -121.83440799748351,
+        23.217999999999996,
+        -114.192
+      ],
+      "point": [
+        159.2,
+        -133.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 53,
+      "id": "haidian-tree-26",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -94.97800000000001,
+        -57.25040799748352,
+        -88.47800000000001,
+        -49.608000000000004
+      ],
+      "point": [
+        4.8,
+        -122.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 54,
+      "id": "haidian-tree-27",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        26.203999999999986,
+        -120.33231099653985,
+        31.203999999999986,
+        -109.82400000000001
+      ],
+      "point": [
+        159.2,
+        -122.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 55,
+      "id": "haidian-tree-28",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -86.242,
+        -52.88240799748352,
+        -79.742,
+        -45.24
+      ],
+      "point": [
+        4.8,
+        -111.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 56,
+      "id": "haidian-tree-29",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        34.18999999999999,
+        -113.0984079974835,
+        40.68999999999999,
+        -105.45599999999999
+      ],
+      "point": [
+        159.2,
+        -111.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 57,
+      "id": "haidian-tree-30",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -77.506,
+        -48.51440799748352,
+        -71.006,
+        -40.872
+      ],
+      "point": [
+        4.8,
+        -100
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 58,
+      "id": "haidian-tree-31",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        43.675999999999995,
+        -111.59631099653983,
+        48.675999999999995,
+        -101.088
+      ],
+      "point": [
+        159.2,
+        -100
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 59,
+      "id": "haidian-tree-32",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -68.77,
+        -44.146407997483514,
+        -62.269999999999996,
+        -36.504
+      ],
+      "point": [
+        4.8,
+        -88.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 60,
+      "id": "haidian-tree-33",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        51.66199999999999,
+        -104.36240799748352,
+        58.16199999999999,
+        -96.72
+      ],
+      "point": [
+        159.2,
+        -88.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 61,
+      "id": "haidian-tree-34",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -60.034,
+        -39.77840799748351,
+        -53.534,
+        -32.135999999999996
+      ],
+      "point": [
+        4.8,
+        -77.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 62,
+      "id": "haidian-tree-35",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        61.147999999999996,
+        -102.86031099653982,
+        66.148,
+        -92.35199999999999
+      ],
+      "point": [
+        159.2,
+        -77.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 63,
+      "id": "haidian-tree-36",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -51.29800000000001,
+        -35.41040799748352,
+        -44.79800000000001,
+        -27.768
+      ],
+      "point": [
+        4.8,
+        -66.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 64,
+      "id": "haidian-tree-37",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        69.13399999999999,
+        -95.62640799748351,
+        75.63399999999999,
+        -87.984
+      ],
+      "point": [
+        159.2,
+        -66.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 65,
+      "id": "haidian-tree-38",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -42.562000000000005,
+        -31.042407997483515,
+        -36.062000000000005,
+        -23.400000000000002
+      ],
+      "point": [
+        4.8,
+        -55.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 66,
+      "id": "haidian-tree-39",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        78.61999999999999,
+        -94.12431099653983,
+        83.61999999999999,
+        -83.616
+      ],
+      "point": [
+        159.2,
+        -55.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 67,
+      "id": "haidian-tree-40",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -33.82600000000001,
+        -26.674407997483513,
+        -27.326000000000004,
+        -19.032
+      ],
+      "point": [
+        4.8,
+        -44
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 68,
+      "id": "haidian-tree-41",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        86.606,
+        -86.89040799748352,
+        93.106,
+        -79.248
+      ],
+      "point": [
+        159.2,
+        -44
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 69,
+      "id": "haidian-tree-42",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -25.089999999999996,
+        -22.30640799748351,
+        -18.589999999999996,
+        -14.663999999999998
+      ],
+      "point": [
+        4.8,
+        -32.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 70,
+      "id": "haidian-tree-43",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        96.092,
+        -85.38831099653983,
+        101.092,
+        -74.88
+      ],
+      "point": [
+        159.2,
+        -32.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 71,
+      "id": "haidian-tree-44",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -16.354,
+        -17.938407997483516,
+        -9.854000000000001,
+        -10.296000000000001
+      ],
+      "point": [
+        4.8,
+        -21.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 72,
+      "id": "haidian-tree-45",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        104.078,
+        -78.15440799748352,
+        110.578,
+        -70.512
+      ],
+      "point": [
+        159.2,
+        -21.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 73,
+      "id": "haidian-tree-46",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -7.618,
+        -13.570407997483514,
+        -1.1180000000000003,
+        -5.928
+      ],
+      "point": [
+        4.8,
+        -10.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 74,
+      "id": "haidian-tree-47",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        113.564,
+        -76.65231099653984,
+        118.564,
+        -66.144
+      ],
+      "point": [
+        159.2,
+        -10.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 75,
+      "id": "haidian-tree-48",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        1.1179999999999994,
+        -9.202407997483515,
+        7.617999999999999,
+        -1.56
+      ],
+      "point": [
+        4.8,
+        0.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 76,
+      "id": "haidian-tree-49",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        121.55000000000001,
+        -69.41840799748351,
+        128.05,
+        -61.775999999999996
+      ],
+      "point": [
+        159.2,
+        0.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 77,
+      "id": "haidian-tree-50",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        9.854000000000001,
+        -4.834407997483515,
+        16.354,
+        2.8080000000000003
+      ],
+      "point": [
+        4.8,
+        12
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 78,
+      "id": "haidian-tree-51",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        131.036,
+        -67.91631099653983,
+        136.036,
+        -57.407999999999994
+      ],
+      "point": [
+        159.2,
+        12
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 79,
+      "id": "haidian-tree-52",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -200.30800000000002,
+        -121.89231099653985,
+        -195.30800000000002,
+        -111.38400000000001
+      ],
+      "point": [
+        16,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 80,
+      "id": "haidian-tree-53",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -190.94800000000004,
+        -126.57231099653984,
+        -185.94800000000004,
+        -116.06400000000001
+      ],
+      "point": [
+        28,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 81,
+      "id": "haidian-tree-54",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -181.58800000000002,
+        -131.25231099653985,
+        -176.58800000000002,
+        -120.74400000000001
+      ],
+      "point": [
+        40,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 82,
+      "id": "haidian-tree-55",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -172.22800000000004,
+        -135.93231099653985,
+        -167.22800000000004,
+        -125.424
+      ],
+      "point": [
+        52,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 83,
+      "id": "haidian-tree-56",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -162.86800000000002,
+        -140.61231099653986,
+        -157.86800000000002,
+        -130.104
+      ],
+      "point": [
+        64,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 84,
+      "id": "haidian-tree-57",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -153.508,
+        -145.29231099653987,
+        -148.508,
+        -134.78400000000002
+      ],
+      "point": [
+        76,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 85,
+      "id": "haidian-tree-58",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -144.14800000000002,
+        -149.97231099653987,
+        -139.14800000000002,
+        -139.46400000000003
+      ],
+      "point": [
+        88,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 86,
+      "id": "haidian-tree-59",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -134.788,
+        -154.65231099653982,
+        -129.788,
+        -144.144
+      ],
+      "point": [
+        100,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 87,
+      "id": "haidian-tree-60",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -125.42800000000003,
+        -159.33231099653983,
+        -120.42800000000003,
+        -148.824
+      ],
+      "point": [
+        112,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 88,
+      "id": "haidian-tree-61",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -116.06800000000003,
+        -164.01231099653984,
+        -111.06800000000003,
+        -153.50400000000002
+      ],
+      "point": [
+        124,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 89,
+      "id": "haidian-tree-62",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -106.70800000000003,
+        -168.69231099653985,
+        -101.70800000000003,
+        -158.18400000000003
+      ],
+      "point": [
+        136,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 90,
+      "id": "haidian-tree-63",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -97.34800000000003,
+        -173.37231099653985,
+        -92.34800000000003,
+        -162.864
+      ],
+      "point": [
+        148,
+        -269.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 91,
+      "id": "haidian-tree-64",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        15.470000000000024,
+        190.16559200251652,
+        21.970000000000024,
+        197.80800000000002
+      ],
+      "point": [
+        -241.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 92,
+      "id": "haidian-tree-65",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        24.830000000000023,
+        185.4855920025165,
+        31.330000000000023,
+        193.12800000000001
+      ],
+      "point": [
+        -229.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 93,
+      "id": "haidian-tree-66",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        34.190000000000026,
+        180.80559200251653,
+        40.690000000000026,
+        188.44800000000004
+      ],
+      "point": [
+        -217.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 94,
+      "id": "haidian-tree-67",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        43.550000000000026,
+        176.12559200251653,
+        50.050000000000026,
+        183.76800000000003
+      ],
+      "point": [
+        -205.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 95,
+      "id": "haidian-tree-68",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        52.910000000000025,
+        171.44559200251652,
+        59.410000000000025,
+        179.08800000000002
+      ],
+      "point": [
+        -193.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 96,
+      "id": "haidian-tree-69",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        62.270000000000024,
+        166.7655920025165,
+        68.77000000000002,
+        174.40800000000002
+      ],
+      "point": [
+        -181.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 97,
+      "id": "haidian-tree-70",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        71.63000000000002,
+        162.08559200251653,
+        78.13000000000002,
+        169.72800000000004
+      ],
+      "point": [
+        -169.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 98,
+      "id": "haidian-tree-71",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        80.99000000000002,
+        157.40559200251653,
+        87.49000000000002,
+        165.04800000000003
+      ],
+      "point": [
+        -157.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 99,
+      "id": "haidian-tree-72",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        90.35000000000002,
+        152.72559200251652,
+        96.85000000000002,
+        160.36800000000002
+      ],
+      "point": [
+        -145.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 100,
+      "id": "haidian-tree-73",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        99.71000000000002,
+        148.0455920025165,
+        106.21000000000002,
+        155.68800000000002
+      ],
+      "point": [
+        -133.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 101,
+      "id": "haidian-tree-74",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        109.07000000000002,
+        143.3655920025165,
+        115.57000000000002,
+        151.008
+      ],
+      "point": [
+        -121.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 102,
+      "id": "haidian-tree-75",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        146.51000000000002,
+        124.6455920025165,
+        153.01000000000002,
+        132.288
+      ],
+      "point": [
+        -73.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 103,
+      "id": "haidian-tree-76",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        155.87000000000003,
+        119.9655920025165,
+        162.37000000000003,
+        127.60800000000002
+      ],
+      "point": [
+        -61.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 104,
+      "id": "haidian-tree-77",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        165.23000000000002,
+        115.28559200251651,
+        171.73000000000002,
+        122.92800000000003
+      ],
+      "point": [
+        -49.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 105,
+      "id": "haidian-tree-78",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        174.59000000000003,
+        110.6055920025165,
+        181.09000000000003,
+        118.24800000000002
+      ],
+      "point": [
+        -37.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 106,
+      "id": "haidian-tree-79",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        183.95000000000002,
+        105.92559200251651,
+        190.45000000000002,
+        113.56800000000003
+      ],
+      "point": [
+        -25.6,
+        265.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 107,
+      "id": "haidian-tree-80",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -173.476,
+        106.17968900346017,
+        -168.476,
+        116.688
+      ],
+      "point": [
+        -259.2,
+        40
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 108,
+      "id": "haidian-tree-81",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -164.74,
+        110.54768900346016,
+        -159.74,
+        121.056
+      ],
+      "point": [
+        -259.2,
+        51.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 109,
+      "id": "haidian-tree-82",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -156.004,
+        114.91568900346016,
+        -151.004,
+        125.42399999999999
+      ],
+      "point": [
+        -259.2,
+        62.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 110,
+      "id": "haidian-tree-83",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -147.268,
+        119.28368900346014,
+        -142.268,
+        129.79199999999997
+      ],
+      "point": [
+        -259.2,
+        73.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 111,
+      "id": "haidian-tree-84",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -138.53199999999998,
+        123.65168900346016,
+        -133.53199999999998,
+        134.16
+      ],
+      "point": [
+        -259.2,
+        84.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 112,
+      "id": "haidian-tree-85",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -129.796,
+        128.01968900346014,
+        -124.79599999999999,
+        138.528
+      ],
+      "point": [
+        -259.2,
+        96
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 113,
+      "id": "haidian-tree-86",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -121.06,
+        132.38768900346014,
+        -116.06,
+        142.896
+      ],
+      "point": [
+        -259.2,
+        107.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 114,
+      "id": "haidian-tree-87",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -112.32399999999998,
+        136.7556890034602,
+        -107.32399999999998,
+        147.264
+      ],
+      "point": [
+        -259.2,
+        118.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 115,
+      "id": "haidian-tree-88",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -103.588,
+        141.12368900346013,
+        -98.588,
+        151.63199999999998
+      ],
+      "point": [
+        -259.2,
+        129.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 116,
+      "id": "haidian-tree-89",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -94.85199999999999,
+        145.49168900346018,
+        -89.85199999999999,
+        156
+      ],
+      "point": [
+        -259.2,
+        140.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 117,
+      "id": "haidian-tree-90",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -86.116,
+        149.85968900346018,
+        -81.116,
+        160.368
+      ],
+      "point": [
+        -259.2,
+        152
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 118,
+      "id": "haidian-tree-91",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -77.38,
+        154.22768900346017,
+        -72.38,
+        164.736
+      ],
+      "point": [
+        -259.2,
+        163.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 119,
+      "id": "haidian-tree-92",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -68.64399999999999,
+        158.59568900346017,
+        -63.64399999999999,
+        169.104
+      ],
+      "point": [
+        -259.2,
+        174.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 120,
+      "id": "haidian-tree-93",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -59.907999999999994,
+        162.96368900346016,
+        -54.907999999999994,
+        173.47199999999998
+      ],
+      "point": [
+        -259.2,
+        185.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 121,
+      "id": "haidian-tree-94",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -51.17199999999998,
+        167.33168900346016,
+        -46.17199999999998,
+        177.84
+      ],
+      "point": [
+        -259.2,
+        196.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 122,
+      "id": "haidian-tree-95",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -42.43599999999999,
+        171.69968900346015,
+        -37.43599999999999,
+        182.208
+      ],
+      "point": [
+        -259.2,
+        208
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 123,
+      "id": "haidian-tree-96",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -33.7,
+        176.06768900346015,
+        -28.700000000000003,
+        186.576
+      ],
+      "point": [
+        -259.2,
+        219.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 124,
+      "id": "haidian-tree-97",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -24.963999999999988,
+        180.4356890034602,
+        -19.963999999999988,
+        190.94400000000002
+      ],
+      "point": [
+        -259.2,
+        230.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 125,
+      "id": "haidian-tree-98",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -16.227999999999994,
+        184.80368900346014,
+        -11.227999999999996,
+        195.31199999999998
+      ],
+      "point": [
+        -259.2,
+        241.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 126,
+      "id": "haidian-tree-99",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -7.491999999999982,
+        189.1716890034602,
+        -2.4919999999999822,
+        199.68
+      ],
+      "point": [
+        -259.2,
+        252.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 127,
+      "id": "haidian-tree-100",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -23.842000000000002,
+        -29.794407997483518,
+        -17.342000000000002,
+        -22.152
+      ],
+      "point": [
+        15.2,
+        -41.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 128,
+      "id": "haidian-tree-101",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -9.49,
+        -26.362407997483515,
+        -2.99,
+        -18.72
+      ],
+      "point": [
+        20,
+        -28
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 129,
+      "id": "haidian-tree-102",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        6.734000000000002,
+        -13.882407997483515,
+        13.234000000000002,
+        -6.24
+      ],
+      "point": [
+        14.4,
+        -1.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 130,
+      "id": "haidian-tree-103",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        27.326000000000004,
+        -11.698407997483514,
+        33.82600000000001,
+        -4.056
+      ],
+      "point": [
+        24.8,
+        14.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 131,
+      "id": "haidian-tree-104",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        44.174,
+        -18.250407997483514,
+        50.674,
+        -10.608
+      ],
+      "point": [
+        44,
+        16.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 132,
+      "id": "haidian-tree-105",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        36.68600000000001,
+        -29.482407997483513,
+        43.18600000000001,
+        -21.84
+      ],
+      "point": [
+        53.6,
+        -2.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 133,
+      "id": "haidian-tree-106",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        24.206000000000003,
+        -35.722407997483515,
+        30.706000000000003,
+        -28.080000000000002
+      ],
+      "point": [
+        53.6,
+        -18.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 134,
+      "id": "haidian-tree-107",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -16.354,
+        -40.402407997483515,
+        -9.853999999999997,
+        -32.76
+      ],
+      "point": [
+        33.6,
+        -50.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 135,
+      "id": "haidian-tree-108",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -2.625999999999997,
+        -34.786407997483515,
+        3.874000000000003,
+        -27.144
+      ],
+      "point": [
+        35.2,
+        -34.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 136,
+      "id": "haidian-tree-109",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        15.469999999999999,
+        -29.482407997483513,
+        21.97,
+        -21.84
+      ],
+      "point": [
+        40,
+        -16
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 137,
+      "id": "haidian-tree-110",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        177.086,
+        30.733592002516488,
+        183.586,
+        38.376000000000005
+      ],
+      "point": [
+        66.4,
+        164.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 138,
+      "id": "haidian-tree-111",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        230.12600000000003,
+        26.05359200251649,
+        236.62600000000003,
+        33.696000000000005
+      ],
+      "point": [
+        106.4,
+        192.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 139,
+      "id": "haidian-tree-112",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        276.30199999999996,
+        17.941592002516487,
+        282.80199999999996,
+        25.584
+      ],
+      "point": [
+        146.4,
+        212
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 140,
+      "id": "haidian-tree-113",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        305.00600000000003,
+        16.069592002516494,
+        311.50600000000003,
+        23.712000000000007
+      ],
+      "point": [
+        167.2,
+        228
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 141,
+      "id": "haidian-tree-114",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        97.21400000000001,
+        86.89359200251648,
+        103.71400000000001,
+        94.536
+      ],
+      "point": [
+        -56.8,
+        185.6
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 142,
+      "id": "haidian-tree-115",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        73.50200000000001,
+        102.49359200251648,
+        80.00200000000001,
+        110.136
+      ],
+      "point": [
+        -92,
+        190.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 143,
+      "id": "haidian-tree-116",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        34.19,
+        111.5415920025165,
+        40.69,
+        119.18400000000001
+      ],
+      "point": [
+        -128.8,
+        176.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 144,
+      "id": "haidian-tree-117",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -35.073999999999984,
+        116.2215920025165,
+        -28.573999999999987,
+        123.86400000000002
+      ],
+      "point": [
+        -179.2,
+        138.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 145,
+      "id": "haidian-tree-118",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -66.898,
+        122.77359200251648,
+        -60.397999999999996,
+        130.416
+      ],
+      "point": [
+        -208,
+        126.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 146,
+      "id": "haidian-tree-119",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        -91.234,
+        135.5655920025165,
+        -84.734,
+        143.208
+      ],
+      "point": [
+        -240,
+        127.2
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 147,
+      "id": "haidian-tree-120",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        62.894000000000005,
+        90.9495920025165,
+        69.394,
+        98.59200000000001
+      ],
+      "point": [
+        -84,
+        168.8
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    },
+    {
+      "owner": 148,
+      "id": "haidian-tree-121",
+      "placeId": null,
+      "kind": "tree",
+      "bounds": [
+        62.894000000000005,
+        79.71759200251648,
+        69.394,
+        87.36
+      ],
+      "point": [
+        -69.6,
+        154.4
+      ],
+      "positionStatus": "schematic",
+      "species": "artistic planting",
+      "dimensionsStatus": "inferred"
+    }
+  ],
+  "buildingCount": 26,
+  "sourcePhotoBillboardsOnMap": 0,
+  "sourceFootprintsUnmodified": false,
+  "allBuildingsUseSameRenderer": true,
+  "footprintPolicy": "Historical locations with photo-informed body/roof refinements; collision uses the same resolved architectural parts.",
+  "styleBoundary": "Reviewed photo features, not measured dimensions; hidden/unidentified exteriors remain explicit estimates.",
+  "assetProvenance": "School-specific procedural architectural meshes reviewed against official multi-view photographs. UW projection/raster/depth engine reused.",
+  "landscape": {
+    "sourceTrees": 122,
+    "sourceBenches": 0,
+    "displayedTrees": 122,
+    "displayedBenches": 0,
+    "rejected": [],
+    "randomlyPlacedTrees": 0,
+    "positions": "deliberate-schematic-planting; not surveyed",
+    "canopiesAndBenchOrientations": "inferred",
+    "sources": [
+      {
+        "id": "campus-plan-2018",
+        "title": "海淀教育 · 海淀外国语校园平面示意（2018）",
+        "url": "https://www.sohu.com/a/232407928_391284",
+        "image": "https://5b0988e595225.cdn.sohucs.com/images/20180521/7ffd9f63d99543d696f8897cebd66cba.jpeg",
+        "date": "2018-05-21",
+        "usedFor": "校园分区、建筑编号及相对布局；手工概括外轮廓",
+        "credit": "海淀教育发布于搜狐",
+        "certainty": "historical-schematic; not a current survey"
+      },
+      {
+        "id": "school-official",
+        "title": "海淀外国语教育集团 · 云赏校园",
+        "url": "https://www.bjfles.com/environment/",
+        "date": "查阅 2026-11-03",
+        "usedFor": "海淀校区身份、设施与校园特色；官方全景入口",
+        "credit": "海淀外国语教育集团",
+        "certainty": "published school introduction; no live access conditions"
+      }
+    ]
+  }
+}
