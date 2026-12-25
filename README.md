@@ -14,3 +14,7 @@
 - [逐栋建筑复原记录](docs/HAIDIAN-ARCHITECTURE.md)
 - [实拍来源与署名](docs/HAIDIAN-PHOTOS.md)
 - [来源与授权说明](LICENSES.md)
+
+## 许可证
+
+项目自有代码和原创素材采用 [MIT 许可证](LICENSE)。Base、第三方组件、实拍照片和外部资料保留各自的许可及署名，详见[来源与许可](LICENSES.md)。

@@ -1,19 +1,21 @@
-Hyper Dimension Haidian — Publication Notice
+MIT License
 
-Aloraisalone publishes this Haidian edition with permission from the original
-UW author. This authorization covers this publication of project-owned material.
-It does not grant a general redistribution license or change third-party rights.
+Copyright (c) 2026 MkaliezZ
 
-Original upstream notice follows.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Hyper Dimension-UW — Private Project Notice
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Copyright (c) 2026 MkaliezZ. All rights reserved for project-owned UW-specific
-source code and original assets, except material carrying a separate license.
-No public redistribution license is granted for that project-owned material.
-
-This notice does not replace, restrict, or relicense separately licensed material.
-The embedded Hyper Dimension Base, third-party code, dependencies, photographs,
-public-data notices, and other attributed material retain their original licenses
-and notices. See LICENSES.md, base/LICENSE, component LICENSE files, and the
-per-asset attribution manifests.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
