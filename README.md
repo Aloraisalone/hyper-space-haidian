@@ -15,7 +15,11 @@ npm --prefix base ci --ignore-scripts --no-audit --no-fund
 npm start
 ```
 
-打开 [本地校园](http://127.0.0.1:4290/)，选择人物后用方向键或 WASD 步行。游客模式无需配置模型密钥。构建工具和回归测试将在下一批加入。
+打开 [本地校园](http://127.0.0.1:4290/)，选择人物后用方向键或 WASD 步行。游客模式无需配置模型密钥。
+
+## 构建与验证
+
+运行 `npm run build` 重建地图和图鉴，再运行 `npm test` 和 `npm run verify`。使用 Python 3 的机器还可通过 `npm run photos:publish` 离线核验实拍并重建照片清单。
 
 ## 资料
 
