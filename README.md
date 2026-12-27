@@ -8,9 +8,9 @@ Explore a pixel-art campus on both banks of the Nanhan River in Beijing. Walk fr
 
 Choose from **33 destinations**, including 26 buildings. Open a place card to see its illustration and, where available, a campus photograph. The guided tour connects landmarks on both sides of the river.
 
-| East gate | Campus bridge | Running track and football pitch |
+| Library | Riverside pavilion | South bank classrooms |
 | :---: | :---: | :---: |
-| ![East gate](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/coherent/portrait-main-gate-v1.png) | ![Campus bridge](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/coherent/portrait-river-bridge-v1.png) | ![Running track and football pitch](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/coherent/portrait-athletics-field-v1.png) |
+| ![Red brick library with a curved facade](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@8892703fc951e9f3cdd0ec9c87302000f3800260/docs/haidian-library.png) | ![Grey tiled pavilion by the Nanhan River](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@8892703fc951e9f3cdd0ec9c87302000f3800260/docs/haidian-riverside.png) | ![Curved classroom buildings along tree-lined paths](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@8892703fc951e9f3cdd0ec9c87302000f3800260/docs/haidian-south-bank.png) |
 
 ## Run locally
 
