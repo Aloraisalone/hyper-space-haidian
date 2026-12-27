@@ -1,33 +1,48 @@
-# Hyper Dimension · 海淀外国语
+# Hyper Space · Haidian Foreign Language School
 
-**海淀版作者与维护者**  [Aloraisalone](https://github.com/Aloraisalone)
+Explore a pixel-art campus on both banks of the Nanhan River in Beijing. Walk from the east gate to the library, cross the footbridge, and follow the south bank to the basketball courts.
 
-在像素校园里穿过南旱河，沿校园桥前往南岸教学区。海淀版包含 26 栋建筑和 33 个可选地点，支持步行、导览、地点图鉴和校园接待。
+![Isometric view of the two halves of the campus, linked by a bridge across the river](docs/haidian-campus.png)
 
-本项目经原作者授权复用 Hyper Dimension-UW v0.11.3 的前后端。海淀校区按 2018 年校园示意图和公开资料复原，建筑尺度与植被包含美术推定，未获学校官方认证。
+## Explore the campus
 
-## 本地预览
+Choose from **33 destinations**, including 26 buildings. Open a place card to see its illustration and, where available, a campus photograph. The guided tour connects landmarks on both sides of the river.
 
-安装 Node.js 22.13 或更高版本，在仓库根目录运行以下命令。
+| East gate | Campus bridge | Running track and football pitch |
+| :---: | :---: | :---: |
+| ![East gate](public/assets/coherent/portrait-main-gate-v1.png) | ![Campus bridge](public/assets/coherent/portrait-river-bridge-v1.png) | ![Running track and football pitch](public/assets/coherent/portrait-athletics-field-v1.png) |
+
+## Run locally
+
+Install [Node.js](https://nodejs.org/) 22.13 or later. From the repository root, run the following commands.
 
 ```sh
 npm --prefix base ci --ignore-scripts --no-audit --no-fund
 npm start
 ```
 
-打开 [本地校园](http://127.0.0.1:4290/)，选择人物后用方向键或 WASD 步行。游客模式无需配置模型密钥。
+Open [the campus in your browser](http://127.0.0.1:4290/), choose a character and save your outfit. You can explore as a guest without an account.
 
-## 构建与验证
+| Action | Controls |
+| --- | --- |
+| Walk | WASD or arrow keys |
+| Pan the map | Click and drag |
+| Inspect a place | Select a building or landmark |
+| Follow a route | Choose a destination and start the guided tour |
 
-运行 `npm run build` 重建地图和图鉴，再运行 `npm test` 和 `npm run verify`。使用 Python 3 的机器还可通过 `npm run photos:publish` 离线核验实拍并重建照片清单。
+## Characters
 
-## 资料
+Pick a starting outfit and customize your character. The preview shows how each outfit looks from all eight walking directions.
 
-- [校园布局与资料边界](docs/HAIDIAN-SOURCES.md)
-- [逐栋建筑复原记录](docs/HAIDIAN-ARCHITECTURE.md)
-- [实拍来源与署名](docs/HAIDIAN-PHOTOS.md)
-- [来源与授权说明](LICENSES.md)
+<img src="public/assets/avatars-v3/eight-view-board-v3.png" alt="Four character outfits shown from eight directions" width="576">
 
-## 许可证
+## Development
 
-项目自有代码和原创素材采用 [MIT 许可证](LICENSE)。Base、第三方组件、实拍照片和外部资料保留各自的许可及署名，详见[来源与许可](LICENSES.md)。
+Edit [the building definitions](data/haidian-architecture.json) or [the layout generator](scripts/prepare-haidian-data.mjs) to change the campus. Rebuild the scene after geometry changes so the artwork, depth map and walking routes stay aligned.
+
+| Command | Purpose |
+| --- | --- |
+| `npm run build` | Generate campus data, scene tiles and landmark illustrations |
+| `npm test` | Run the regression suite |
+| `npm run verify` | Check 66 routes to and from the gate and validate the scene files |
+| `npm run photos:publish` | Verify local photos and rebuild the photo index offline with Python 3 |\n
