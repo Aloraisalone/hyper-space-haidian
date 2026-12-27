@@ -2,7 +2,7 @@
 
 Explore a pixel-art campus on both banks of the Nanhan River in Beijing. Walk from the east gate to the library, cross the footbridge, and follow the south bank to the basketball courts.
 
-![Isometric view of the two halves of the campus, linked by a bridge across the river](docs/haidian-campus.png)
+![Isometric view of the two halves of the campus, linked by a bridge across the river](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/docs/haidian-campus.png)
 
 ## Explore the campus
 
@@ -10,7 +10,7 @@ Choose from **33 destinations**, including 26 buildings. Open a place card to se
 
 | East gate | Campus bridge | Running track and football pitch |
 | :---: | :---: | :---: |
-| ![East gate](public/assets/coherent/portrait-main-gate-v1.png) | ![Campus bridge](public/assets/coherent/portrait-river-bridge-v1.png) | ![Running track and football pitch](public/assets/coherent/portrait-athletics-field-v1.png) |
+| ![East gate](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/coherent/portrait-main-gate-v1.png) | ![Campus bridge](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/coherent/portrait-river-bridge-v1.png) | ![Running track and football pitch](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/coherent/portrait-athletics-field-v1.png) |
 
 ## Run locally
 
@@ -34,7 +34,7 @@ Open [the campus in your browser](http://127.0.0.1:4290/), choose a character an
 
 Pick a starting outfit and customize your character. The preview shows how each outfit looks from all eight walking directions.
 
-<img src="public/assets/avatars-v3/eight-view-board-v3.png" alt="Four character outfits shown from eight directions" width="576">
+<img src="https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-haidian@727d6a8f19f08b6b8d4623bb4aebb5c8fdf93272/public/assets/avatars-v3/eight-view-board-v3.png" alt="Four character outfits shown from eight directions" width="576">
 
 ## Development
 
